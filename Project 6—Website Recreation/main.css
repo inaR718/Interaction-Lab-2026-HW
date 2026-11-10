@@ -1,0 +1,413 @@
+h1{
+    font-family: "Nata Sans", sans-serif;
+    font-size: 4em;
+}
+
+p{
+    font-family: "EB Garamond", serif;
+    font-size: 1.5em;
+}
+
+h3{
+    font-family: "Cutive Mono", monospace;
+    font-size: 0.75em;
+    text-transform:uppercase;
+}
+
+h4{
+    font-family: "EB Garamond", serif;
+    font-weight: normal;
+    font-size: 3em;
+}
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.text-link{
+    color:brown;
+    display:flex;
+    flex-flow:row;
+    gap: 12px;
+}
+
+#betl{
+    color:rgb(240, 221, 203);
+}
+
+.arrow{
+    transition-duration: 0.5s;
+}
+
+.arrow:hover{
+    transform:translateX(12px);
+}
+
+.running-header{
+    position: absolute;
+    background-color: rgb(244, 240, 233);
+    height: 20px;
+    width: 100%;
+    place-content: center;
+}
+
+.running-header-text{
+    display: flex;
+    flex-flow: row;
+    gap: 40px;
+    place-content: center;
+    margin: 12px;
+    color:rgb(73, 72, 70);
+}
+
+
+
+.header{
+    display: flex;
+    margin: 0 auto;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    padding-left: 5%;
+    background-color: rgb(244, 240, 233);
+    align-items: center;
+    place-content: left;
+}
+
+.header-text1{
+    margin-top: 0px;
+    width: 200px;
+    text-align: left;
+    color:rgb(73, 72, 70);
+}
+
+.header-text2{
+    margin: 0px;
+    text-align: center;
+    position: relative;
+    left: 13%;
+    width:600px;
+    color:rgb(73, 72, 70);
+}
+
+
+
+
+
+.main{
+    display: flex;
+    background-image: url(IMAGES/Homepage-e1633192216610.jpg);
+    height: 900px;
+    background-size: cover;
+    margin: 0;
+}
+
+.main-text{
+    display: flex;
+    width: 900px;
+    max-height: 200px;
+    margin: 0;
+    margin-bottom: 20px;
+    position: relative;
+    top: 60%;
+    padding-left: 7%;
+    color: white;
+}
+
+.main-text-caption{
+    margin: 30px;
+    color:rgb(73, 72, 70);
+}
+.sticker{
+    position: fixed;
+    left: 85%;
+    top: 10%;
+    background-color:rgb(126, 73, 44);
+    height: 150px;
+    width: 150px;
+    border-radius: 100%;
+    place-content: center;
+    transform:rotate(-30deg);
+    transition-duration: 1s;
+    z-index: 100;
+}
+
+.sticker:hover{
+    transform:rotate(30deg);
+    transition-duration: 0.25s;
+}
+
+.sticker-text{
+    text-align: center;
+    color:white;
+}
+
+
+
+
+
+.la-foret-text-body{
+    width:400px;
+}
+
+.la-foret{
+    display:inline-flex;
+    background-color:rgb(244, 240, 233);
+    padding: 90px;
+    align-items:baseline;
+    gap: 10px;
+    width: 100vw;
+    place-content: center;
+}
+
+.la-foret-text{
+    color:rgb(73, 72, 70);
+}
+
+.la-foret-image{
+    transform:rotate(-90deg);
+    height: 180px;
+    width: 200px;
+    display:flex;
+    flex-direction:column;
+}
+
+.la-foret-schema{
+    height: auto;
+    width: 100px;
+    transform:rotate(-90deg);
+}
+
+.la-foret-image-caption{
+    width: 100px;
+    color:rgb(73, 72, 70);
+}
+
+
+
+.line{
+    position: absolute;
+    background-color: black;
+    width: 90%;
+    height: 1px;
+    left: 5%;
+}
+
+
+
+
+
+.la-maison{
+    background-color: rgb(244, 240, 233);
+    display:flex;
+    flex-flow: row;
+    gap: 30px;
+    padding: 7%;
+    place-content: center;
+}
+
+.la-maison-text{
+    width: 500px;
+    color:rgb(73, 72, 70);
+}
+
+.la-maison-image-container{
+    display: flex;
+    flex-flow: row wrap;
+    gap: 30px;
+}
+
+.la-maison-image-1{
+    position: relative;
+    width: 400px;
+}
+
+.la-maison-image-2{
+    position: relative;
+    width: 300px;
+    height: 400px;
+    width: auto;
+    align-self:flex-end;
+}
+
+
+
+.les-chambres{
+    display:flex;
+    flex-direction: row-reverse;
+    height: 900px;
+}
+
+.les-chambres-image{
+    width: 50%;
+    height: auto;
+}
+
+.les-chambres-text-container{
+    padding: 100px;
+    place-content: center;
+    background-color:rgb(228, 214, 191);
+    color:rgb(73, 72, 70);
+}
+
+
+
+.decouverte-column{
+    display:flex;
+    flex-flow:column;
+}
+
+.la-decouverte{
+    display:inline-flex;
+    background-color:rgb(244, 240, 233);
+    padding: 90px;
+    gap: 10px;
+    width: 100vw;
+}
+
+.la-decouverte-text{
+    width:400px;
+    color:rgb(73, 72, 70);
+}
+
+.la-decouverte-image{
+    height: 180px;
+    width: 200px;
+    padding: 7%;
+    gap:12px;
+    display:flex;
+    gap: 2px;
+    align-items:flex-end;
+    position: relative;
+    left:160px;
+}
+
+.decouverte-schema{
+    width: 150px;
+}
+
+.decouverte-caption{
+    transform:rotate(-90deg);
+    height:fit-content;
+    width:fit-content;
+    color:rgb(73, 72, 70);
+}
+
+.horse{
+    height: 400px;
+    position: relative;
+    left: 8%;
+}
+
+
+
+.le-bien-etre{
+    display:flex;
+    flex-direction: row;
+    height: 900px;
+}
+
+.le-bien-etre-image{
+    width: 50%;
+    height: auto;
+}
+
+.le-bien-etre-text-container{
+    padding: 100px;
+    place-content: center;
+    background-color:rgb(137, 128, 114);
+    display: flex;
+    flex-flow: column;
+    gap:12px;
+    color:rgb(240, 221, 203);
+}
+
+.footer{
+    
+}
+
+.footer-body{
+    padding: 7%;
+    background-color:rgb(63, 61, 55);
+    display:flex;
+    flex-flow: column;
+    align-items: center;
+    gap:12px;
+    color:rgb(240, 221, 203);
+}
+
+.header-text-footer{
+    width: 600px;
+    text-align: center;
+}
+
+.footer-numbers{
+    display:flex;
+    flex-flow: row;
+    gap: 12px;
+}
+
+.running-header-bottom{
+    display:flex;
+    flex-flow: row;
+    align-items:last baseline;
+    justify-content: space-between;
+    padding-left: 7%;
+    padding-right: 7%;
+    padding-bottom: 1%;
+    background-color:rgb(63, 61, 55);
+    color:rgb(240, 221, 203);
+}
+
+.running-header-bottom-text{
+    color:rgb(240, 221, 203);
+    display: flex;
+    flex-flow: row;
+    gap: 40px;
+    place-content: center;
+    margin: 12px;
+}
+
+.credits{
+    display:flex;
+    flex-flow:row;
+    gap: 20px;
+}
+
+.credits-name{
+    display:flex;
+    flex-flow:column;
+    text-align: right;
+}
+
+.credit-answers{
+    display:flex;
+    flex-flow:column;
+    text-align: right;
+    transition-duration:0.5s;
+}
+
+#dimanche{
+    transition-duration:0.5s;
+}
+#dimanche:hover{
+    color:white;
+}
+
+
+#studiokrabb{
+    transition-duration:0.5s;
+}
+#studiokrabb:hover{
+    color:white;
+}
+
+
+#ourstory{
+    transition-duration:0.5s;
+}
+#ourstory:hover{
+    color:white;
+}
