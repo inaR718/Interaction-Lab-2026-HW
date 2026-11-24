@@ -1,3 +1,103 @@
+/* CALENDAR */
+*{
+    box-sizing: border-box;
+}
+
+h1{
+    font-family:"Glass Antiqua", cursive;
+    font-size: 10em;
+}
+
+h2{
+    font-family:"Glass Antiqua", cursive;
+}
+
+.calendar-container{
+    background-color:#1d003a;
+    padding-bottom: 30px;
+}
+
+.month{
+    background-color:#aa0316;
+    text-align: center;
+    padding: 30px;
+}
+
+.header{
+    display:flex;
+    flex-direction:row;
+    gap:20px;
+    padding:20px;
+    justify-content:space-around;
+    color:#aa0316;
+}
+
+.week{
+    display:flex;
+}
+
+.day{
+    color:#aa0316;
+    flex:1;
+    padding:20px;
+    text-align:right;
+    border:1px;
+    border-style:solid;
+    border-color:#aa0316;
+    border-radius:3px;
+    margin:3px;
+}
+
+
+
+
+@media(min-width:678px){
+    .header{
+        display:flex;
+        flex-direction:row;
+        gap:20px;
+        padding:20px;
+        justify-content:space-around;
+        color:#aa0316;
+    }
+
+    .day{
+        color:#aa0316;
+        flex:1;
+        height: 100px;
+        padding:20px;
+        text-align:right;
+        border:1px;
+        border-style:solid;
+        border-color:#aa0316;
+        border-radius:3px;
+        margin:3px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .item-parent{
     display: flex;
     background-color:rgb(244, 228, 208);

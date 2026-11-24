@@ -1,0 +1,292 @@
+/* GENERAL */
+*{
+    margin: 0px;
+    box-sizing:border-box;
+}
+
+h1{
+    font-family: "Cutive Mono", monospace;
+    font-size: 7em;
+    text-transform:uppercase;
+    font-weight: bold;
+}
+
+h2{
+    font-family: "Anuphan", sans-serif;
+    font-size:3em;
+}
+
+p{
+      font-family: "EB Garamond", serif;
+      font-size: 1em;
+}
+/* GENERAL */
+
+
+body{
+    background:linear-gradient(#6BBEF0, #4FB7CD, #4C6748,#43331C,#FF0051);
+}
+
+.logo1{
+    position:fixed;
+    height: 100vh;
+    right: 93%;
+    animation:bounce;
+    animation-timing-function: ease-in-out;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+.logo2{
+    position:fixed;
+    height: 100vh;
+    left:93%;
+    animation:bounce;
+    animation-timing-function: ease-in-out;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes bounce{
+    0%{
+        top:-10%;
+    }
+    25%{
+    }
+    50%{
+        top:10%;
+    }
+    75%{
+    }
+    100%{
+        top:-10%;
+    }
+}
+
+/* MENU */
+.MENU{
+    display:flex;
+    flex-direction: row;
+    justify-content:space-evenly;
+    padding: 30px;
+}
+
+menu:hover{
+    color:#FF0051;
+    transition: 0.5s;
+}
+
+menu{
+    text-align:center;
+    font-family: "Cutive Mono", monospace;
+}
+/* MENU */
+
+
+
+
+
+/* MAIN */
+.MAIN{
+    display:flex;
+    flex-direction: column;
+    position: relative;    
+    padding-left: 60px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-right: 0px;
+    left: 60%;
+    margin-bottom:400px;
+    margin-right:0px;
+    width:fit-content;
+}
+/* MAIN */
+
+
+/* OYSTER */
+.oyster{
+    position:absolute;
+    transition:opacity 2s ease-in-out;
+    left: 10%;
+    top: 35%;
+}
+
+.default{
+    opacity: 1;
+    display:block;
+    transition: 2s ease;
+    backface-visibility: hidden;
+}
+
+.pearl{
+    height: 300px;
+    position: absolute;
+    top:50px;;
+    z-index:1;
+    left: 400px;
+    opacity: 0;
+    transition: 2s ease;
+}
+
+.onhover{
+    transition: 2s ease;
+    position: absolute;
+    top: 0%;
+    opacity: 0;
+}
+
+.oyster:hover .default{
+    opacity: 0;
+}
+
+.oyster:hover .onhover{
+opacity: 1;
+}
+
+.oyster:hover .pearl{
+opacity: 1;
+}
+
+/* OYSTER */
+
+
+/* FLYING BEETLE */
+.flying_beetle{
+    position:absolute;
+    transition:opacity 1s;
+    left: 50%;
+    top: 140%;
+}
+
+.beetle_closed{
+    opacity: 1;
+    display:block;
+    transition: 0.5s;
+    backface-visibility: hidden;
+}
+
+.beetle_open{
+    transition: 0.5s;
+    position: absolute;
+    top: 0%;
+    opacity: 0;
+}
+
+.flying_beetle:hover .beetle_closed{
+    opacity:0;
+}
+
+.flying_beetle:hover .beetle_open{
+    opacity:1;
+    animation: flying;
+    animation-duration: 4s;
+    animation-timing-function: ease-out;
+    animation-iteration-count: infinite;
+    animation-delay:1s;
+}
+
+@keyframes flying{
+    0%{
+        left:20px;
+        transform:rotate(20deg);
+    }
+    25%{
+        top: -400px;
+        left:700px;
+        transform:rotate(45deg);
+    }
+    50%{
+        left:-700px;   
+        transform:rotate(-240deg);
+    }
+    75%{
+        top: 400px;
+        left:-60px;
+        transform:rotate(-340deg);
+    }
+    100%{
+        left:20px;
+        transform:rotate(-360deg);
+    }
+}
+
+/* FLYING BEETLE */
+
+
+
+/* ABOUT */
+.ABOUT{
+    display: flex;
+    gap: 30px;
+    flex-direction:row;
+    padding: 60px;
+    margin-left: 9%;
+    margin-right: 9%;
+}
+
+.about_card{
+    padding-left: 60px;
+    padding-right: 60px;
+}
+/* ABOUT */
+
+/* ART */
+.ART{
+    display:flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 60px;
+    margin-left: 9%;
+    margin-right: 9%;
+}
+
+.art_elements{
+    display:flex;
+    flex-direction: row;
+    overflow:scroll;
+    gap: 100px;
+}
+
+/* ART */
+
+/* LITERATURE */
+.LITERATURE{
+    display:flex;
+    flex-direction: column;
+    padding: 60px;
+    margin-left: 9%;
+    margin-right: 9%;
+}
+
+.worktitle{
+    transition:1s;
+}
+
+.litworks{
+    text-align:left;
+}
+
+.credit{
+    text-align: right;
+    transition:1s;
+}
+
+.worktitle:hover{
+    color:#FF0051;
+}
+/* LITERATURE */
+
+/* CREDITS */
+/* CREDITS */
+
+.container{
+    display:flex;
+    flex-direction:row;
+    gap:30px;
+    place-content:center;
+    padding: 60px;
+}
+
+.item{
+    max-width:250px;
+    text-justify: left;
+}

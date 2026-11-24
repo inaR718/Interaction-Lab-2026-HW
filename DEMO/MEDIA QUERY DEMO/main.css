@@ -1,0 +1,92 @@
+/* Mobile */
+body{
+    background-color:coral;
+}
+
+.outer-container{
+    display:flex;
+    flex-direction: column;
+    gap:10px;
+}
+
+.container{
+    height:100px;
+    background-color:rgb(255, 246, 240);
+}
+
+.container img{
+    display:none;
+}
+
+/* Tablet */
+@media(min-width:678px){
+    body{
+        background-color:rgb(251, 206, 179);
+    }
+    .outer-container{
+        display:flex;
+        flex-direction: row;
+    }
+    .container{
+        flex: 1;
+        height:600px;
+        background-color:rgb(255, 246, 240);
+        /* You have to write 'flex: 1;' to give the rectangles a width. 
+        This is because by default, the width for a row is always 0.
+        But for a column, the width is 100% to the edges of the page by default.
+        So if your rectangles aren't appearing after putting it in, it may be because you haven't given it a width. */
+    }   
+}
+
+/*  
+
+You must copy and paste the code that you want to be changed into the section
+
+Min-width means that when it's above the minimum width of 678 pixels, it will be the color you indicated
+
+*/
+
+
+
+
+
+/* Normal Desktop */
+@media(min-width:1024px){
+    body{
+        background-color:blueviolet;
+    }
+
+/* How can I make an image appear inside the squares I make and only appear after it becomes normal desktop size and bigger?
+- Make div container
+- Put image inside the div
+- The images will be their natural size and not fit into the divs so...
+- Make a tag for the images inside the containers by writing...
+-     .container img{
+        width:100%;
+        height:100%;
+        object-fit: cover;
+    }
+- This will make all the images fit inside the div
+- So how do you make it disappear? Use 'display:none' to make it disappear then use 'display:block' to bring it back
+*/
+
+    .container img{
+        width:100%;
+        height:100%;
+        object-fit: cover;
+        display:block;
+    }
+}
+
+/* This means that when you go over 1024, it will be the color you indicated */
+
+
+
+
+
+/* Wide Desktop */
+@media(min-width:1440px){
+    body{
+        background-color:darkgreen;
+    }
+}
