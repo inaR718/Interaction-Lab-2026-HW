@@ -1,7 +1,17 @@
 /* GENERAL */
 *{
-    margin: 0px;
     box-sizing:border-box;
+    margin:0px;
+}
+
+a{
+    text-decoration: none;
+    color:black;
+    transition:1s;
+}
+
+a:hover{
+    color:#FF0051;
 }
 
 h1{
@@ -9,42 +19,25 @@ h1{
     font-size: 7em;
     text-transform:uppercase;
     font-weight: bold;
+    line-height:90px;
 }
 
 h2{
     font-family: "Anuphan", sans-serif;
     font-size:3em;
+    line-height: 55px;
 }
 
 p{
       font-family: "EB Garamond", serif;
-      font-size: 1em;
+      font-size: 1.2em;
 }
+
+
 /* GENERAL */
 
 
-body{
-    background:linear-gradient(#6BBEF0, #4FB7CD, #4C6748,#43331C,#FF0051);
-}
-
-.logo1{
-    position:fixed;
-    height: 100vh;
-    right: 93%;
-    animation:bounce;
-    animation-timing-function: ease-in-out;
-    animation-duration: 4s;
-    animation-iteration-count: infinite;
-}
-.logo2{
-    position:fixed;
-    height: 100vh;
-    left:93%;
-    animation:bounce;
-    animation-timing-function: ease-in-out;
-    animation-duration: 4s;
-    animation-iteration-count: infinite;
-}
+/* ANIMATION */
 
 @keyframes bounce{
     0%{
@@ -60,6 +53,62 @@ body{
     100%{
         top:-10%;
     }
+}
+
+
+@keyframes flying{
+    0%{
+        left:20px;
+        transform:rotate(20deg);
+    }
+    25%{
+        top: -400px;
+        left:700px;
+        transform:rotate(45deg);
+    }
+    50%{
+        left:-700px;   
+        transform:rotate(-240deg);
+    }
+    75%{
+        top: 400px;
+        left:-60px;
+        transform:rotate(-340deg);
+    }
+    100%{
+        left:20px;
+        transform:rotate(-360deg);
+    }
+}
+
+/* ANIMATION */
+
+
+
+body{
+    background:linear-gradient(#6BBEF0, #4FB7CD 8%, #2d6325,#442a06 85%,#FF0051);
+}
+
+.logo1{
+    position:fixed;
+    z-index:100;
+    height: 100vh;
+    right: 93%;
+    /* animation:bounce;
+    animation-timing-function: ease-in-out;
+    animation-duration: 4s;
+    animation-iteration-count: infinite; */
+}
+
+.logo2{
+    position:fixed;
+    height: 100vh;
+    left:93%;
+    z-index:100;
+    /* animation:bounce;
+    animation-timing-function: ease-in-out;
+    animation-duration: 4s;
+    animation-iteration-count: infinite; */
 }
 
 /* MENU */
@@ -78,6 +127,7 @@ menu:hover{
 menu{
     text-align:center;
     font-family: "Cutive Mono", monospace;
+    font-size:1.2em;
 }
 /* MENU */
 
@@ -89,15 +139,23 @@ menu{
 .MAIN{
     display:flex;
     flex-direction: column;
-    position: relative;    
-    padding-left: 60px;
-    padding-top: 60px;
-    padding-bottom: 60px;
-    padding-right: 0px;
-    left: 60%;
-    margin-bottom:400px;
+    margin-bottom:250px;
+    padding: 60px;
+    padding-left:120px;
     margin-right:0px;
     width:fit-content;
+}
+
+.main_text_small{
+    padding-top: 30px;
+    width:400px;
+    padding-left:15px;
+}
+
+.HEAD{
+    font-size:11em;
+    place-content: center;
+    line-height:120px;
 }
 /* MAIN */
 
@@ -106,8 +164,9 @@ menu{
 .oyster{
     position:absolute;
     transition:opacity 2s ease-in-out;
-    left: 10%;
-    top: 35%;
+    left: 30%;
+    top: 30%;
+    transform:rotate(-20deg);
 }
 
 .default{
@@ -151,10 +210,8 @@ opacity: 1;
 
 /* FLYING BEETLE */
 .flying_beetle{
-    position:absolute;
+    position:relative;
     transition:opacity 1s;
-    left: 50%;
-    top: 140%;
 }
 
 .beetle_closed{
@@ -184,59 +241,91 @@ opacity: 1;
     animation-delay:1s;
 }
 
-@keyframes flying{
-    0%{
-        left:20px;
-        transform:rotate(20deg);
-    }
-    25%{
-        top: -400px;
-        left:700px;
-        transform:rotate(45deg);
-    }
-    50%{
-        left:-700px;   
-        transform:rotate(-240deg);
-    }
-    75%{
-        top: 400px;
-        left:-60px;
-        transform:rotate(-340deg);
-    }
-    100%{
-        left:20px;
-        transform:rotate(-360deg);
-    }
-}
-
 /* FLYING BEETLE */
 
+/* BEETLES */
+.beetle1{
+    width:fit-content;
+    transition: 0.5s;
+}
 
+.beetle1:hover .beetle_closed{
+    opacity:0;
+}
+
+.beetle1:hover .beetle1_message{
+    opacity:1;
+}
+
+.beetle1_message{
+    transition: 0.5s;
+    opacity: 0;
+    position:absolute;
+    background-color:#FF0051;
+    box-shadow: 20px 20px 30px #2f472b;
+    padding: 30px;
+    margin-left:7%;
+}
+
+.beetle2{
+    width:fit-content;
+}
+/* BEETLES */
 
 /* ABOUT */
 .ABOUT{
     display: flex;
     gap: 30px;
     flex-direction:row;
-    padding: 60px;
-    margin-left: 9%;
-    margin-right: 9%;
+    background-color:#8f005d;
+    padding: 70px;
+    filter:blur(30px);
+    transition: 0.5s;
+    /* box-shadow: 20px 20px 30px #2f472b; */
+}
+
+.ABOUT:hover{
+    filter:blur(0px);
+    transition:0.5s;
+}
+
+.about_left{
+    display:flex;
+    flex-direction:column;
+    gap:60px;
+}
+
+.beetles{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-around;
+}
+
+.about-title{
+    padding-left:120px;
 }
 
 .about_card{
-    padding-left: 60px;
-    padding-right: 60px;
+    padding:60px;
+    padding-right:120px;
+    padding-top:0px;
+    width:fit-content;
 }
 /* ABOUT */
 
 /* ART */
 .ART{
     display:flex;
-    flex-direction: column;
-    gap: 30px;
+    flex-direction: row;
+    gap: 90px;
     padding: 60px;
-    margin-left: 9%;
-    margin-right: 9%;
+    margin-top:200px;
+}
+
+.art_title{
+    padding: 90px;
+    padding-bottom:30px;
+    padding-top:0px;
 }
 
 .art_elements{
@@ -251,26 +340,38 @@ opacity: 1;
 /* LITERATURE */
 .LITERATURE{
     display:flex;
-    flex-direction: column;
+    flex-direction:column;
     padding: 60px;
-    margin-left: 9%;
-    margin-right: 9%;
+    margin-top:200px;
+}
+
+.work{
+    display:flex;
+    flex-direction:row;
+    align-items:baseline;
+    justify-content:space-between;
+    transition:1s;
+}
+
+.lit_title{
+    padding-left:90px;
 }
 
 .worktitle{
-    transition:1s;
+    padding-left:90px;
 }
 
 .litworks{
     text-align:left;
 }
 
-.credit{
+.author{
     text-align: right;
     transition:1s;
+    padding-right:90px;
 }
 
-.worktitle:hover{
+.work:hover{
     color:#FF0051;
 }
 /* LITERATURE */
@@ -278,15 +379,134 @@ opacity: 1;
 /* CREDITS */
 /* CREDITS */
 
-.container{
-    display:flex;
-    flex-direction:row;
-    gap:30px;
-    place-content:center;
-    padding: 60px;
+.CREDITS{
+    margin-top:200px;
 }
 
-.item{
-    max-width:250px;
-    text-justify: left;
+.credit{
+    display:flex;
+    flex-direction:row;
+    padding-left:100px;
+    padding-right:100px;
+    justify-content:space-between;
+    transition:1s;
 }
+
+.credit:hover{
+    color:#fffdfe;
+}
+
+.name{
+    text-align: right;
+}
+
+
+/* ARTICLE PAGE */
+
+.lit_body{
+    background-color:#fffdfe;
+    padding: 90px;
+    position:relative;
+    place-content:center;
+    align-content:center;
+    margin: 120px;
+    filter:blur(30px);
+    transition:1s;
+}
+
+.lit_body:hover{
+    filter:blur(0px);
+    transition:1s;
+}
+
+.mono{
+    font-family: "Cutive Mono", monospace;
+    word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.mono_10{
+    font-family: "Cutive Mono", monospace;
+    left: 10%;
+    position:relative;
+    word-wrap:break-word;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width:900px;
+}
+
+.serif{
+    font-family: "EB Garamond", serif;
+    overflow-wrap:break-word;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.serif_10{
+    position:relative;
+    left: 10%;
+    font-family: "EB Garamond", serif;
+    overflow-wrap:break-word;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 700px;
+}
+
+.serif_30{
+    position:relative;
+    left: 30%;
+    font-family: "EB Garamond", serif;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 700px;
+}
+
+.serif_40{
+    position:relative;
+    left:40%;
+    font-family: "EB Garamond", serif;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 600px;
+    
+}
+
+.serif_50{
+    position:relative;
+    left:50%;
+    font-family: "EB Garamond", serif;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 500px;
+}
+
+.serif_60{
+    position:relative;
+    left: 60%;
+    width:250px;
+    font-family: "EB Garamond", serif;
+    overflow-wrap:break-word;
+    word-wrap:break-word;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 700px;
+}
+
+.serif70{
+    position:relative;
+    left: 70%;
+    width:100px;
+    font-family: "EB Garamond", serif;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 700px;
+}
+
+.mono0{
+    font-family: "Cutive Mono", monospace;
+}
+
+.ohio{
+    text-decoration: line-through;
+}
+/* ARTICLE PAGE */
