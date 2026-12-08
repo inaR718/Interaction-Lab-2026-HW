@@ -1,0 +1,186 @@
+/* GENERAL */
+*{
+    margin: 0px;
+}
+
+h1{
+    font-family: "Titillium Web", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    line-height: 35px;;
+}
+
+p{
+    font-family: "Albert Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+}
+
+a{
+    color:black;
+    text-decoration:none;
+}
+/* MAIN */
+
+
+
+.MAIN_TEXT{
+    margin: 60px;
+    position:fixed;
+    z-index: 10;
+    display:flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.MAIN_heading{
+}
+
+.MAIN_body{
+    display:flex;
+    justify-content:space-between;
+    width: 340px;
+}
+
+.body_text{
+
+}
+
+.gradient_left{
+    position:absolute;
+    z-index:9;
+    display: block;
+    bottom: 0;
+    width: 20%;
+    left: 80%;
+    height: 100vw;
+    background: linear-gradient(90deg, transparent 0, rgb(255, 255, 255) 50%);
+}
+
+.gradient_left_big{
+    display: block;
+    position: fixed;
+    z-index: 8;
+    bottom: 0;
+    width: 60%;
+    height: 100vw;
+    background: linear-gradient(-90deg, transparent 0, rgb(255, 255, 255) 50%);
+}
+
+.gradient_right{
+    display: block;
+    position: absolute;
+    z-index: 8;
+    bottom: 0;
+    width: 10%;
+    height: 100vw;
+    background: linear-gradient(-90deg, transparent 0, rgb(255, 255, 255) 50%);
+}
+
+.WORK_CAROUSEL{
+    display:flex;
+    overflow:scroll;
+    gap: 120px;
+    padding-left: 400px;
+    padding-right: 400px;
+    padding-top: 200px;
+    padding-bottom: 200px;
+    z-index: 1;
+}
+
+.WORK_work{
+    transition: 0.5s;
+    padding: 20px;
+    padding-bottom: 60px;
+    box-shadow: 5px 5px 10px rgb(197, 180, 180);
+    z-index: 2;
+}
+
+.WORK_work:hover{
+    box-shadow: 10px 10px 30px rgb(197, 180, 180);
+    font-weight: bold;
+    transition: 0.5s;
+    transform:rotate(-3deg);
+    z-index: 2;
+}
+
+.work_image{
+    padding-bottom: 10px;
+}
+
+.BODY{
+    position:fixed;
+    z-index: 9;
+    margin: 60px;
+    padding-top: 200px;
+    max-width: 350px;
+}
+
+.ALBUM{
+    position:relative;
+    display:flex;
+    flex-direction: column;
+    z-index: 5;
+    margin-left:800px;
+    padding-top: 280px;
+    margin-bottom: 800px;
+}
+
+.album{
+    padding: 20px;
+    padding-bottom: 60px;
+    width: 400px;
+    box-shadow: 5px 5px 10px rgb(197, 180, 180);
+}
+
+.album:hover{
+    box-shadow: 10px 10px 30px rgb(197, 180, 180);
+    font-weight: bold;
+    transition: 0.5s;
+    transform:rotate(-3deg);
+}
+
+#album2{
+    position:relative;
+    left: 20%;
+    top: 100px;
+}
+
+#album3{
+    position:relative;
+    left: 10%;
+    top: 300px;
+}
+
+#album4{
+    position:relative;
+    left: 0%;
+    top: 600px;
+}
+
+#EP_album4{
+    position:relative;
+    top: 400px;
+}
+
+#EP_album5{
+    width: 250px;
+    position:relative;
+    top: 600px;
+    left: 15%;
+}
+
+#EP_album6{
+    width: 300px;
+    position:relative;
+    top: 800px;
+    left: 20%;
+    margin-bottom: 400px;
+}
+
+#album5{
+    position:relative;
+    top: 900px;
+    margin-bottom: 400px;
+}
