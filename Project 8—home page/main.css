@@ -81,7 +81,7 @@ a{
 .WORK_CAROUSEL{
     display:flex;
     overflow:scroll;
-    gap: 120px;
+    gap: 90px;
     padding-left: 400px;
     padding-right: 400px;
     padding-top: 200px;
